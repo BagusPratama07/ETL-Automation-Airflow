@@ -156,7 +156,7 @@ Graph view example:
 
 ## 👤 Author
 
-**Bagus Pratama**
-Information Technology Graduate | Data Analyst & Data Engineer
-📧 [bagusdiazp@gmail.com](mailto:bagusdiazp@gmail.com)
-🔗 [LinkedIn](https://www.linkedin.com/in/bagus-diaz-pratama)
+**Bagus Pratama**  
+Information Technology Graduate | Data Analyst & Data Engineer  
+📧 [bagusdiazp@gmail.com](mailto:bagusdiazp@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/bagus-diaz-pratama)  
